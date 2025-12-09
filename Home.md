@@ -17,7 +17,6 @@ This project delivers a structured Test Plan and Test Cases that combine manual 
 ### ◼️ Test Documentation
 This section describes overall scope, objectives, and approach to testing
 * [Test Plan](Test-Plan) 
-* [Exploratory Charter Statements](charter-statements)
 * [Test Cases](Test-Cases)
   - [Search Index](component-1)
   - [Admissions FAQ](component-2)
